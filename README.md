@@ -2,7 +2,7 @@
 
 BLACK Game Port PC
 
-![BLACK-PortPC](BLACK-PortPC/Assets/black-port-pc-br.jpg)
+![BLACK-PortPC](Assets/black-port-pc-br.jpg)
 
 BLACK Port PC é um projeto voltado para levar a experiência do clássico *BLACK* ao PC, buscando oferecer uma experiência de jogo mais fluida, com renderização a **60 quadros por segundo (FPS)**.
 
